@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aux Importes - Produtos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+    }
+    h1 {
+      margin: 0;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      text-align: center;
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .card h3 {
+      margin: 10px 0;
+    }
+    .card p {
+      color: #555;
+      margin: 5px 0;
+    }
+    .price {
+      font-weight: bold;
+      color: #e60000;
+      font-size: 18px;
+    }
+    .btn {
+      display: inline-block;
+      margin: 10px 0 15px;
+      padding: 10px 15px;
+      background: #222;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #e60000;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Aux Importes</h1>
+    <p>Confira nossos produtos em destaque!</p>
+  </header>
+
+  <div class="container">
+    <!-- Produto 1 -->
+    <div class="card">
+      <img src="imagem/airpods.jpg" alt="Fone Bluetooth">
+      <h3>Fone Bluetooth</h3>
+      <p>Qualidade de som incrível.</p>
+      <p class="price">R$ 79,90</p>
+      <a href="https://wa.me/5563992075163?text=Olá%2C%20tenho%20interesse%20no%20Fone%20Bluetooth%20por%20R$79%2C90" class="btn" target="_blank">Comprar</a>
+    </div>
+
+    <!-- Produto 2 -->
+    <div class="card">
+      <img src="imagem/fitaled12v.jpg" alt="Fita LED RGB">
+      <h3>Fita LED RGB 5m</h3>
+      <p>Controle remoto + Fonte inclusa.</p>
+      <p class="price">R$ 59,90</p>
+      <a href="https://wa.me/5563992075163?text=Olá%2C%20tenho%20interesse%20na%20Fita%20LED%20RGB%205m%20por%20R$59%2C90" class="btn" target="_blank">Comprar</a>
+    </div>
+
+    <!-- Produto 3 -->
+    <div class="card">
+      <img src="imagem/images.jfif" alt="Umidificador de Ar">
+      <h3>Mini Umidificador</h3>
+      <p>200ml, iluminação LED.</p>
+      <p class="price">R$ 49,90</p>
+      <a href="https://wa.me/5563992075163?text=Olá%2C%20tenho%20interesse%20no%20Mini%20Umidificador%20por%20R$49%2C90" class="btn" target="_blank">Comprar</a>
+    </div>
+  </div>
+
+</body>
+</html>
